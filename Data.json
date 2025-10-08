@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 13 Pro",
+      "description": "The iPhone 13 Pro features a stunning Super Retina XDR display, A15 Bionic chip, ProMotion technology, and an advanced triple-camera system for pro-level photography.",
+      "price": 1099.99,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/apple-iphone-13-pro/thumbnail.webp",
+      "quantity": 1
+    },
+    {
+      "id": 2,
+      "title": "iPhone 14",
+      "description": "Experience next-level performance with the iPhone 14, featuring the A15 Bionic chip, enhanced battery life, and a superior dual-camera system for stunning photos and videos.",
+      "price": 1199.99,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/apple-iphone-14/thumbnail.webp",
+      "quantity": 1
+    },
+    {
+      "id": 3,
+      "title": "iPhone 14 Pro Max",
+      "description": "The iPhone 14 Pro Max redefines innovation with Dynamic Island, A16 Bionic chip, and an Always-On display. Perfect blend of performance, design, and camera excellence.",
+      "price": 1399.99,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/apple-iphone-14-pro-max/thumbnail.webp",
+      "quantity": 1
+    },
+    {
+      "id": 4,
+      "title": "iPhone SE (3rd Gen)",
+      "description": "Compact and powerful, the iPhone SE (3rd Gen) delivers A15 Bionic performance in a classic design with a 4.7-inch Retina HD display and Touch ID security.",
+      "price": 499.99,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/apple-iphone-se/thumbnail.webp",
+      "quantity": 0
+    },
+    {
+      "id": 5,
+      "title": "iPhone 15 Pro",
+      "description": "The iPhone 15 Pro introduces titanium design, USB-C, and the groundbreaking A17 Pro chip. Experience unmatched performance and advanced photography capabilities.",
+      "price": 1499.99,
+      "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/apple-iphone-15-pro/thumbnail.webp",
+      "quantity": 0
+    }
+  ]
+}
